@@ -309,6 +309,24 @@ DTSTAMP:20260920T020554Z
 URL:https://compiegne-geek-convention.fr/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Spinatori
+DESCRIPTION:Spinatorii revient pour une nouvelle édition en 2027 au Centre des Congrès d'Épinal.
+DTSTART:20270227T090000Z
+DTEND:20270228T170000Z
+LOCATION:Centre Des Congrès. 7\, Avenue de Saint-Dié. 88000 Épinal
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:11b52089b33741288a02533d0f94c498@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261130T220918Z
+LAST-MODIFIED:20261130T220918Z
+DTSTAMP:20261130T220919Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://billetterie.spinatorii.fr/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mang'eek
 DESCRIPTION:Le Mang'eek#3\, salon manga\, convention et brocante geek organisé par l'association Mang'eek\, se tiendra les 9 et 10 mai 2026 de 10h à 18h au Centre Jules Romain\, 29B Rue Claude Debussy\, à Jarny (Meurthe-et-Moselle\, 54).\n\nAu programme : stands de créateurs\, brocante geek\, univers manga\, cosplay et animations accessibles à tous les passionnés de culture japonaise et pop culture. Une ambiance conviviale et familiale dans le Grand Est pour cette 3ème édition.\n\nEt bonne nouvelle : l'entrée est entièrement gratuite ! 🎉\n\n\n\n
 X-ALT-DESC;FMTTYPE=text/html:<p style="box-sizing:border-box\; border-style:solid\; border-width:0px" class="my-2 [&amp\;+p]:mt-4 [&amp\;_strong:has(+br)]:inline-block [&amp\;_strong:has(+br)]:pb-2">Le<span>&nbsp\;</span><b>Mang'eek#3</b>\, salon manga\, convention et brocante geek organisé par l'association Mang'eek\, se tiendra les<span>&nbsp\;</span><b>9 et 10 mai 2026 de 10h à 18h</b><span>&nbsp\;</span>au<span>&nbsp\;</span><b>Centre Jules Romain</b>\, 29B Rue Claude Debussy\, à<span>&nbsp\;</span><b>Jarny</b><span>&nbsp\;</span>(Meurthe-et-Moselle\, 54).<br /></p><p style="box-sizing:border-box\; border-style:solid\; border-width:0px" class="my-2 [&amp\;+p]:mt-4 [&amp\;_strong:has(+br)]:inline-block [&amp\;_strong:has(+br)]:pb-2">Au programme : stands de créateurs\, brocante geek\, univers manga\, cosplay et animations accessibles à tous les passionnés de culture japonaise et pop culture. Une ambiance conviviale et familiale dans le Grand Est pour cette 3ème édition.<br /></p><p style="box-sizing:border-box\; border-style:solid\; border-width:0px" class="my-2 [&amp\;+p]:mt-4 [&amp\;_strong:has(+br)]:inline-block [&amp\;_strong:has(+br)]:pb-2">Et bonne nouvelle :<span>&nbsp\;</span><b>l'entrée est entièrement gratuite !</b><span>&nbsp\;</span>🎉<br /></p><div><br /></div>
