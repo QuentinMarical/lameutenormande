@@ -205,6 +205,24 @@ DTSTAMP:20260920T020554Z
 URL:https://event.imagin-con.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Association Épitamine Nocturne d'Hiver 2026
+DESCRIPTION:L'Association Épitamine organise une nocturne d'Hiver le samedi 5 décembre 2026 de 20h à 6h du matin du dimanche 6 décembre 2026 au 24\, Rue Pasteur soit dans leurs locaux Épitech à Le Kremlin-Bicêtre dans le 94.\n\nAu programme :\n- Stands artistes\n- Jeux vidéo\n- Jeux de société\n- Origami\n- Dessin\n- Modélisme\n- Loups-garous\n- Karaoké\n- Quiz\n- Jeux vidéos musicaux\n- Jeux traditionnels\n- Cosplays\n\nTarifs :\nPrévente : 5\,50 €\nEntrée : 6 €\nÉtudiant IONIS : Gratuit
+DTSTART:20261205T190000Z
+DTEND:20261206T050000Z
+LOCATION:24\, Rue Pasteur. 94270 Le Kremlin-Bicêtre
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:0aace5012ba6418388b08c8ff999e9a7@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261130T222244Z
+LAST-MODIFIED:20261130T222244Z
+DTSTAMP:20261130T222245Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://www.helloasso.com/associations/epitanime/evenements/nocturne-d-hiver-2026
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🦊 Canthrofur 6 : Veillée des mystères
 DESCRIPTION:6ème édition pour la Canthrofur toujours au VTF de Saint-Sauves-d'Auvergne\, non loin de la Bourboule en voiture à une dizaine de minutes.\n\n
 X-ALT-DESC;FMTTYPE=text/html:<div>6ème édition pour la Canthrofur toujours au VTF de Saint-Sauves-d'Auvergne\, non loin de la Bourboule en voiture à une dizaine de minutes.<br /></div>
