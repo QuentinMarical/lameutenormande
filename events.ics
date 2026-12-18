@@ -1606,6 +1606,24 @@ DTSTAMP:20261216T125916Z
 URL:https://japanmangawave.com/colmar/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Echos & Merveilles Festival
+DESCRIPTION:Echos & Merveilles Festival est un grand Festival des Cultures de l'Imaginaire\, tendance médiéval et fantastique.\n\nIl s'agit d'un événement annuel dans lequel on trouve plusieurs scènes musicales et des dizaines de concerts\, un marché artisanal de grande qualité\, des animations pour toute la famille (initiations\, reconstitutions\, chasses au trésor\, jeux\, spectacles divers...)\n\nUn moment de découverte et de partage hors du temps.
+DTSTART:20270505T220000Z
+DTEND:20270509T215900Z
+LOCATION:Rue de la Briqueterie. 31150 Bruguières
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:7c636056a9d14d43871102049f0c3197@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261218T203352Z
+LAST-MODIFIED:20261218T203352Z
+DTSTAMP:20261218T203352Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://www.echosetmerveilles.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Nova Pop Days
 DESCRIPTION:
 DTSTART:20260703T220000Z
