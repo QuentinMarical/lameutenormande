@@ -1839,6 +1839,24 @@ LAST-MODIFIED:20261108T113334Z
 DTSTAMP:20261216T125916Z
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FantastikCon 8
+DESCRIPTION:FantastikCon est une convention du cinéma de genre\, fantastique et pop culture.\n\nCrée par GUEGUEN Virginie présidente de l'association à but non lucratif\, POP CULTURE DU VAR.\nNotre équipe dévouée travaille sans relâche pour offrir des expériences uniques et magiques à nos visiteurs et exposants.\nNous espérons apporter de la joie et de l'émerveillement à tous ceux qui franchissent les portes de la FantastikCon.
+DTSTART:20270924T220000Z
+DTEND:20270926T215900Z
+LOCATION:Avenue Charles Sandro. 83130 La Garde
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:8d42545f980c4e8bbc972d570d08ed27@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261218T203126Z
+LAST-MODIFIED:20261218T203126Z
+DTSTAMP:20261218T203128Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://www.fantastikcon.fr/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Médiévales de Falaise
 DESCRIPTION:
 DTSTART;VALUE=DATE:20260808
