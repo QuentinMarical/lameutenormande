@@ -23,7 +23,7 @@ URL:https://campfiretails.org
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🦊 FCD 8 (Fur Calva Dance 8)
-DESCRIPTION:La Normandi'Furs organise la 8ème édition de la FCD au Village Vacances de Blainville-sur-Mer.\nThème : Gaulois.
+DESCRIPTION:La Normandi'Furs organise la 8ème édition de la FCD au Village Vacances de Blainville-sur-Mer.\nThème : Gaulois.\n\nUPDATE : Depuis le 28/10/2026\, les dates indiqués ne sont plus garanti suite à un conflit résultant d'un imprévu administratif du côté VTF\, nous (l'association organisant la FCD) devons réévaluer les possibilités d'organisation sur cette période. La FCD 2027 ne pourra pas se tenir dans le lieu habituel aux dates annoncés\, et la forte demande à cette période rend malheureusement difficile la recherche d'un lieu alternatif pour ces mêmes dates.
 DTSTART:20270618T120000Z
 DTEND:20270622T080000Z
 LOCATION:Village de vacances VTF Le Sénéquet. Rue de la Vieille Digue\, 50560 Blainville-sur-Mer\, France
@@ -33,8 +33,8 @@ STATUS:CONFIRMED
 UID:01ee730b3cf546478c1a349f6c9d976c@zoho.eu
 TRANSP:OPAQUE
 CREATED:20260930T124650Z
-LAST-MODIFIED:20260930T125001Z
-DTSTAMP:20261216T125916Z
+LAST-MODIFIED:20261218T201738Z
+DTSTAMP:20261218T201738Z
 ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
 ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
 URL:https://fcd.normandifurs.fr
