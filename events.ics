@@ -1670,6 +1670,24 @@ DTSTAMP:20261216T125916Z
 URL:https://www.helloasso.com/associations/gemenos-culture-evenements/evenements/gemomangako-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Japan Tours Festival 2027
+DESCRIPTION:Créé en 2015\, le Japan Tours Festival est le plus grand événement dédié à la culture japonaise et à la pop culture en région Centre-Val de Loire. Il se tient chaque année début juillet au Parc Expo de Tours\, sur trois jours (la prochaine édition aura lieu du 2 au 4 juillet 2027).\n\nLe festival réunit plus de 20 000 visiteurs dans une ambiance familiale et festive\, autour d'une programmation très variée :\n- Pop culture et geek : espaces dédiés aux mangas\, à l'animation\, aux jeux vidéo\, à l'e-sport\, ainsi que des rencontres et dédicaces avec des invités (mangakas\, comédiens de doublage\, musiciens).\n- Cosplay : défilés et concours majeurs\, le festival accueillant notamment la grande finale de la Coupe de France de Cosplay.\n- Traditions et gastronomie : ateliers de calligraphie\, origami\, cérémonie du thé\, démonstrations d'arts martiaux\, concerts (J-pop\, J-rock\, K-pop) et stands de street food japonaise.\n- Boutiques : plus de 400 exposants proposant figurines\, vêtements\, mangas\, créations artisanales et produits dérivés. \n\nLa billetterie est ouverte : https://www.japantoursfestival.com/billetterie
+DTSTART:20270702T080000Z
+DTEND:20270704T160000Z
+LOCATION:Parc des expositions de Tours - Grand Hall. 13\, Avenue Camille Chautemps. 37000 Tours
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:85c37ad2878740e99a6ce9c90e77dd23@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261218T202734Z
+LAST-MODIFIED:20261218T202734Z
+DTSTAMP:20261218T202734Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://www.japantoursfestival.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Samhain 2026
 DESCRIPTION:
 DTSTART;VALUE=DATE:20261030
