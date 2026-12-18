@@ -395,6 +395,24 @@ DTSTAMP:20261216T125916Z
 URL:https://www.geek-days.com/lille/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mang'Arras Festival
+DESCRIPTION:Mang'Arras Festival réunit manga\, cosplay\, TCG\, gaming\, boutiques\, créations originales\, littérature et BD\, animations\, expositions et rencontres : un week-end manga et pop culture au cœur des Hauts-de-France\, sur plus de 5 000 m² d’espaces intérieurs et extérieurs.
+DTSTART:20270417T080000Z
+DTEND:20270418T160000Z
+LOCATION:Artois Expo. 50\, Avenue Roger Salengro. 62223 Saint-Laurent-Blangy
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:142d4530e84f4f85a0864aba826414a5@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261218T205740Z
+LAST-MODIFIED:20261218T205740Z
+DTSTAMP:20261218T205741Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://www.manga-arras.fr/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🦊 Furbar de Rouen
 DESCRIPTION:
 DTSTART:20260711T170000Z
@@ -2228,6 +2246,24 @@ DTSTAMP:20261216T125916Z
 ATTENDEE;CN="go@events.lameute";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:go@events.lameute
 ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
 URL:https://www.facebook.com/p/Gravenchon-GeekFest-2025-61574984526520/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🦊 Touffurs Édition Hiver 2027
+DESCRIPTION:Touffurs est un rassemblement furry à taille humaine organisé deux fois par an dans le sud de la France (région Occitanie) par l'association Touffurs Events\, avec le soutien de la communauté Toulouse Furs.\n\nLancé en 2026\, l'événement se distingue par son concept de "vacances & chill" décliné en deux saisons :\n- Format convivial et tout compris : contrairement aux grandes conventions en hôtel\, Touffurs se tient dans des centres de vacances ou des domaines privatisés\, avec un tarif unique incluant l'accès à l'événement\, l'hébergement et les repas.\n- Édition Hiver : tournée vers la montagne et les activités hivernales. La prochaine édition aura lieu du 4 au 7 mars 2027 au Domaine d'Arignac\, en Ariège (à environ 45 minutes d'Ax-les-Thermes)\, pour un tarif de base de 160 €.\n- Édition Été : orientée détente et baignade (organisée au bord du lac de Saint-Ferréol à Revel en septembre 2026\, avec une jauge limitée à 65 participants).
+DTSTART:20270303T230000Z
+DTEND:20270307T225900Z
+LOCATION:30\, Route de Foix. 09400 Arignac
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:9f82f2f9a37f4bfe9dad2882c962bcc6@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261218T205249Z
+LAST-MODIFIED:20261218T205249Z
+DTSTAMP:20261218T205249Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+URL:https://touffurs.org/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Médiévale de Brie-Comte-Robert
