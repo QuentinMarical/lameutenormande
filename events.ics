@@ -516,6 +516,23 @@ ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAI
 URL:https://festivalmangalaxy.fr/shop?e=b
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🦊 Furbar Rouen
+DESCRIPTION:Au programme de ce mois de Janvier :\nA partir de 14h * : activité -> Patinoire\nA partir de 19h : Furbar au QG habituel à l'Antre du Malt\n\n* : Horaire susceptible d'être modifié.\n\nInscription OBLIGATOIRE via le Telegram du Furbar de Rouen afin de réserver notamment au niveau du bar.\nToute personne non inscrit se verra refusé l'accès au bar.
+DTSTART:20270116T130000Z
+DTEND:20270116T225900Z
+LOCATION:L'Antre du Malt-Craft Beer Pub. 14\, Place Martin Luther King. 76000 Rouen
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:20b7f87624d048a2a1766615349a00b6@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261229T201019Z
+LAST-MODIFIED:20261229T201019Z
+DTSTAMP:20261229T201020Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Japan Otaku Festival La Roche-sur-Yon
 DESCRIPTION:
 DTSTART:20260328T090000Z
