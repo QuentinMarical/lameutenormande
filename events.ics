@@ -3207,6 +3207,23 @@ ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAI
 URL:https://linktr.ee/pontogeek27500
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🦊 Furbar Rouen
+DESCRIPTION:Au programme de ce mois d'Avril :\nA partir de 14h * : activité -> Cinéma\nA partir de 19h : Furbar au QG habituel à l'Antre du Malt\n\n* : Horaire susceptible d'être modifié.\n\nInscription OBLIGATOIRE via le Telegram du Furbar de Rouen afin de réserver notamment au niveau du bar.\nToute personne non inscrit se verra refusé l'accès au bar.
+DTSTART:20270410T120000Z
+DTEND:20270410T215900Z
+LOCATION:L'Antre du Malt-Craft Beer Pub. 14\, Place Martin Luther King. 76000 Rouen
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:df456bb5e52747eb84fdee4631de891a@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261229T201455Z
+LAST-MODIFIED:20261229T201455Z
+DTSTAMP:20261229T201456Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Paris Manga et Sci-Fi Show
 DESCRIPTION:39ème édition pour Paris Manga et Sci-Fi Show. Et pour cette année\, nouveau hall et nouvelle version.\n
 X-ALT-DESC;FMTTYPE=text/html:<div>39ème édition pour Paris Manga et Sci-Fi Show. Et pour cette année\, nouveau hall et nouvelle version.</div>
