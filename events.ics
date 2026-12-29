@@ -124,6 +124,23 @@ DTSTAMP:20261216T125916Z
 URL:https://escaledudragon.fr/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🦊 Furbar Rouen
+DESCRIPTION:Au programme de ce mois de Février :\nA partir de 14h * : activité -> Normannia\nA partir de 19h : Furbar au QG habituel à l'Antre du Malt\n\n* : Horaire susceptible d'être modifié.\n\nInscription OBLIGATOIRE via le Telegram du Furbar de Rouen afin de réserver notamment au niveau du bar.\nToute personne non inscrit se verra refusé l'accès au bar.
+DTSTART:20270220T130000Z
+DTEND:20270220T225900Z
+LOCATION:L'Antre du Malt-Craft Beer Pub. 14\, Place Martin Luther King. 76000 Rouen
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:04f70cf84ccb442f87f9e5c4595b9f36@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261229T201148Z
+LAST-MODIFIED:20261229T201148Z
+DTSTAMP:20261229T201150Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Peri Geek Asia
 DESCRIPTION:
 DTSTART:20260627T080000Z
