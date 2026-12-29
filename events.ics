@@ -1545,6 +1545,23 @@ DTSTAMP:20261216T125916Z
 URL:https://www.bocapole.fr/spectacles/79-evenements/576-boc-n-geek-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🦊 Furbar Rouen
+DESCRIPTION:Au programme de ce mois de Mai :\nA partir de 14h * : activité -> Les médiévales de Rouen\nA partir de 19h : Furbar au QG habituel à l'Antre du Malt\n\n* : Horaire susceptible d'être modifié.\n\nInscription OBLIGATOIRE via le Telegram du Furbar de Rouen afin de réserver notamment au niveau du bar.\nToute personne non inscrit se verra refusé l'accès au bar.
+DTSTART:20270508T120000Z
+DTEND:20270508T215900Z
+LOCATION:L'Antre du Malt-Craft Beer Pub. 14\, Place Martin Luther King. 76000 Rouen
+CLASS:PUBLIC
+IMPORTANT:0
+STATUS:CONFIRMED
+UID:73fd18bc655c4a19882b0fc5609757da@zoho.eu
+TRANSP:OPAQUE
+CREATED:20261229T201634Z
+LAST-MODIFIED:20261229T201634Z
+DTSTAMP:20261229T201635Z
+ATTENDEE;CN="spyro@lameutenormande.fr";CUTYPE=INDIVIDUAL;ROLE=OPT-PARTICIPANT;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:MAILTO:spyro@lameutenormande.fr
+ATTENDEE;CN="Nitra";CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:MAILTO:nitrafoxmail@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Paris Manga Sci-Fi Show by TGS
 DESCRIPTION:
 DTSTART;VALUE=DATE:20261003
